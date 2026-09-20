@@ -1,5 +1,3 @@
-# Mods libres para repack
-
 ## Administration
 
 ## Animales - infectados - desafios
