@@ -1,12 +1,26 @@
-* [[ADMIN]]
-* [[ANIMALES_ZOMBIES_DESAFIOS]]
-* [[ARMAMENTO_HERRAMIENTAS]]
-* [[CHAT_MAPA_NAVEGACION_HUD]]
-* [[COLECCIONES_DE_ARTICULOS]]
-* [[COMIDA_ALIMENTACION_MEDICINA]]
-* [[CONSTRUCCION]]
-* [[EDITOR_STATIC_ASSETS]]
-* [[INVENTARIO_VESTIMENTA]]
-* [[MECANISMOS_AMBIENTACION]]
-* [[SERVER_SIDE_MODS]]
-* [[VEHICULOS]]
+# Mods libres para repack
+
+## Administration
+
+## Animales - infectados - desafios
+
+## Armamento - herramientas
+
+## Chat - mapa - navegación - HUD
+
+## Colecciones de artículos
+
+## Comida - Medicina - Salud
+
+## Construcción - Raid
+
+## Editor - Assets estáticos
+
+## Inventario - Vestimenta
+
+## Mecanismos - Ambientación
+
+## Server-side
+
+## Vehículos
+
