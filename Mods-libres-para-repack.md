@@ -1,4 +1,4 @@
-## Administration
+## Administración
 
 * Admin Book https://steamcommunity.com/sharedfiles/filedetails/?id=3360630821
 * Admin Clothing Set https://steamcommunity.com/sharedfiles/filedetails/?id=1658025234
