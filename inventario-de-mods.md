@@ -42,13 +42,11 @@
 * [RAX_Branding_NEWYORK](https://steamcommunity.com/sharedfiles/filedetails/?id=3587522379)
 * [RAX_NEWYORK_CustomGear](https://steamcommunity.com/sharedfiles/filedetails/?id=3593452636)
 * [RAX_NEWYORK_ServerModPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3590973646)
-
 * [SLPD_03GX_RopaClanes](https://steamcommunity.com/sharedfiles/filedetails/?id=3531396137)
 * [SLPD_ModPack_Badlands_BRANDING](https://steamcommunity.com/sharedfiles/filedetails/?id=3786991148)
 * [SLPD_ModPack_Badlands_DZE](https://steamcommunity.com/sharedfiles/filedetails/?id=3786991490)
 * [SLPD_ModPack_Badlands_GEAR](https://steamcommunity.com/sharedfiles/filedetails/?id=3786992206)
 * [SLPD_ModPack_Badlands_VEHICLE](https://steamcommunity.com/sharedfiles/filedetails/?id=3786992669)
-
 * [SLPDDEVTEAM_03GX](https://steamcommunity.com/sharedfiles/filedetails/?id=3536137557)
 * [SLPDDEVTEAM_03GX_RopaClanes](https://steamcommunity.com/sharedfiles/filedetails/?id=3536138998)
 * [SLPDDEVTEAM_Branding_Namalsk](https://steamcommunity.com/sharedfiles/filedetails/?id=3536135100)
