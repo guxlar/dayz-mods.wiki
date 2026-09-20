@@ -1,1 +1,1 @@
-[[Wiki GUXLARLAND]]
+[Wiki GUXLARLAND](/guxlarland)
