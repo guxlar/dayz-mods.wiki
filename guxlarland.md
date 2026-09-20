@@ -1,8 +1,9 @@
 # GUXLARLAND
 
 ## Servidores
-* [https://discord.gg/t4PE25HhwC Servidor Discord]
-* [https://whatismyipaddress.com/ip/45.59.162.15 Servidor DayZ IP 45.59.162.15 (3625)] [https://dayzsalauncher.com/api/v1/query/45.59.162.15/3626 dayzsalauncher api query]
+[text](url)
+* [Discord](https://discord.gg/t4PE25HhwC)
+* [DayZ test server](https://whatismyipaddress.com/ip/45.59.162.15) - [dayzsalauncher api query](https://dayzsalauncher.com/api/v1/query/45.59.162.15/3626)
 
 ## DayZ mods
 * [[Mods GUXLARLAND]]
