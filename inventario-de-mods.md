@@ -7,7 +7,7 @@
 * [GUXLARLAND_ModPack_LOOT](https://steamcommunity.com/sharedfiles/filedetails/?id=3772370406)
 * [GUXLARLAND_ModPack_VEHICLES](https://steamcommunity.com/sharedfiles/filedetails/?id=3772371046)
 
-## Propios
+## Propios para uso público
 
 * [GUX_Billboards_Arland](https://steamcommunity.com/sharedfiles/filedetails/?id=3567707717)
 * [GUX_Cassettes](https://steamcommunity.com/sharedfiles/filedetails/?id=3570794421)
@@ -35,7 +35,7 @@
 * [GUXLAR_ServerModPack_MAINE](https://steamcommunity.com/sharedfiles/filedetails/?id=3718763455)
 * [GUXLAR_ServerModPack_PATAGONIA](https://steamcommunity.com/sharedfiles/filedetails/?id=3669364912)
 
-## Realizados para terceros
+## Exclusivos para otros servidores
 
 * [RAX_Billboards](https://steamcommunity.com/sharedfiles/filedetails/?id=3594178025)
 * [RAX_Branding](https://steamcommunity.com/sharedfiles/filedetails/?id=3556456984)
