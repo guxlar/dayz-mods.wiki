@@ -7,8 +7,3 @@
 * [[Mods GUXLARLAND]]
 * [[Mods libres para repack|Mods libres para repack]]
 
-## Acerca de DayZ
-* [[DayZ wikipedia|DayZ wikipedia]]
-* [[Historia de DayZ|Historia de DayZ]]
-* [[DayZ Guidelines|DayZ Guidelines]]
-* [[Guía de Levitins_World]]
