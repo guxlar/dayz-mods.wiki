@@ -1,1 +1,1 @@
-[Wiki GUXLARLAND](/dayz-mods/wiki/guxlarland)
+[Wiki GUXLARLAND](https://github.com/guxlar/dayz-mods/wiki/guxlarland)
