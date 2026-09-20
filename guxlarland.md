@@ -1,7 +1,7 @@
 # GUXLARLAND
 
 ## Servidores
-[text](url)
+
 * [Discord](https://discord.gg/t4PE25HhwC)
 * [DayZ test server](https://whatismyipaddress.com/ip/45.59.162.15) - [dayzsalauncher api query](https://dayzsalauncher.com/api/v1/query/45.59.162.15/3626)
 
