@@ -4,6 +4,6 @@
 * [DayZ test server](https://whatismyipaddress.com/ip/45.59.162.15) - [dayzsalauncher api query](https://dayzsalauncher.com/api/v1/query/45.59.162.15/3626)
 
 ## DayZ mods
-* [[Mods GUXLARLAND]]
+* [[Inventario de mods]|inventario-de-mods]
 * [[Mods libres para repack|Mods libres para repack]]
 
