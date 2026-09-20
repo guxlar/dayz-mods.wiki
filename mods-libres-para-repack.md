@@ -390,6 +390,7 @@
    * TP_Apoc_M1025 https://steamcommunity.com/sharedfiles/filedetails/?id=3737385977
    * TP_Apoc_Pickup https://steamcommunity.com/sharedfiles/filedetails/?id=3738834788
    * TP_Apoc_SUV https://steamcommunity.com/sharedfiles/filedetails/?id=3738839427
+   * TP_Apoc_VehiclePack https://steamcommunity.com/sharedfiles/filedetails/?id=3796104627
    * TP_MaverickX3 https://steamcommunity.com/sharedfiles/filedetails/?id=3680127339
    * zBikeSpawner https://steamcommunity.com/sharedfiles/filedetails/?id=3350906272
 
