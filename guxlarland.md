@@ -1,5 +1,3 @@
-# GUXLARLAND
-
 ## Servidores
 
 * [Discord](https://discord.gg/t4PE25HhwC)
