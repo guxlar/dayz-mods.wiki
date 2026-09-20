@@ -7,4 +7,5 @@
 
 * [[Mods libres para repack|Mods libres para repack]]
 * [Inventario](https://github.com/guxlar/dayz-mods/wiki/inventario-de-mods)
+* [test[|inventario de mods]]
 
