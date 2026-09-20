@@ -1,1 +1,1 @@
-Welcome to the dayz-mods wiki!
+[[Wiki GUXLARLAND]]
