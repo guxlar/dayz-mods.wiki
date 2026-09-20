@@ -1,4 +1,4 @@
-## Repacks
+## Repacks (libres)
 
 * [GUXLARLAND_ModPack_AI](https://steamcommunity.com/sharedfiles/filedetails/?id=3772367302)
 * [GUXLARLAND_ModPack_AUDIO](https://steamcommunity.com/sharedfiles/filedetails/?id=3772367927)
@@ -7,7 +7,7 @@
 * [GUXLARLAND_ModPack_LOOT](https://steamcommunity.com/sharedfiles/filedetails/?id=3772370406)
 * [GUXLARLAND_ModPack_VEHICLES](https://steamcommunity.com/sharedfiles/filedetails/?id=3772371046)
 
-## Propios para uso público
+## Propios (libres)
 
 * [GUX_Billboards_Arland](https://steamcommunity.com/sharedfiles/filedetails/?id=3567707717)
 * [GUX_Cassettes](https://steamcommunity.com/sharedfiles/filedetails/?id=3570794421)
@@ -28,14 +28,14 @@
 * [TerraIgnota](https://steamcommunity.com/sharedfiles/filedetails/?id=3803176195)
 * [UnMapaDesaparecido](https://steamcommunity.com/sharedfiles/filedetails/?id=3364115075)
 
-## Exclusivos para mis servidores
+## Para mis servidores (exclusivos)
 
 * [GUXLAR_ServerModPack_ARLAND](https://steamcommunity.com/sharedfiles/filedetails/?id=3661962574)
 * [GUXLAR_ServerModPack_DESERT](https://steamcommunity.com/sharedfiles/filedetails/?id=3749760678)
 * [GUXLAR_ServerModPack_MAINE](https://steamcommunity.com/sharedfiles/filedetails/?id=3718763455)
 * [GUXLAR_ServerModPack_PATAGONIA](https://steamcommunity.com/sharedfiles/filedetails/?id=3669364912)
 
-## Exclusivos para otros servidores
+## Para otros servidores (exclusivos)
 
 * [RAX_Billboards](https://steamcommunity.com/sharedfiles/filedetails/?id=3594178025)
 * [RAX_Branding](https://steamcommunity.com/sharedfiles/filedetails/?id=3556456984)
