@@ -157,6 +157,7 @@
 * [RedFalcon Desert Camo Net](https://steamcommunity.com/sharedfiles/filedetails/?id=2577168070)
 * [Repair Stations](https://steamcommunity.com/sharedfiles/filedetails/?id=2921256386)
 * [Skaerheim Log Cabin](https://steamcommunity.com/sharedfiles/filedetails/?id=3509286820)
+* Smaller Wooden Logs https://steamcommunity.com/sharedfiles/filedetails/?id=3386860356
 * [Solar Panel Power System](https://steamcommunity.com/sharedfiles/filedetails/?id=2534155979)
 * [SpiritO SeaChest](https://steamcommunity.com/sharedfiles/filedetails/?id=3022042637)
 * [TrashBin](https://steamcommunity.com/sharedfiles/filedetails/?id=3483568526)
