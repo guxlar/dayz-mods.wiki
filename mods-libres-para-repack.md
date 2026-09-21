@@ -243,6 +243,7 @@
 * [Water Tower](https://steamcommunity.com/sharedfiles/filedetails/?id=3799862971)
 * [Waterplant Building](https://steamcommunity.com/sharedfiles/filedetails/?id=3501986165)
 * [Wooden Room Building](https://steamcommunity.com/sharedfiles/filedetails/?id=3739774497)
+* Wooden Stilt House with Fireplace https://steamcommunity.com/sharedfiles/filedetails/?id=3780790873
 * [WoodLand_Towers](https://steamcommunity.com/sharedfiles/filedetails/?id=3738441738)
 * [Zens Static Barbed Wire](https://steamcommunity.com/sharedfiles/filedetails/?id=2954295983)
 
