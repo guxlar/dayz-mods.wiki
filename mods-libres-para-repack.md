@@ -16,6 +16,7 @@
 * [baby deer](https://steamcommunity.com/sharedfiles/filedetails/?id=2861702495)
 * [Baby farm animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2833613278)
 * [Bers Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3437138388)
+* [Branch monster](https://steamcommunity.com/sharedfiles/filedetails/?id=3805656847)
 * [Brok Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3451940343)
 * [BXD_Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=3679548242)
 * [BXD_Zombie](https://steamcommunity.com/sharedfiles/filedetails/?id=3486002207)
