@@ -39,6 +39,7 @@
 * [IronhordeBandits](https://steamcommunity.com/sharedfiles/filedetails/?id=3739257978)
 * [NoxZ Car Drop](https://steamcommunity.com/sharedfiles/filedetails/?id=3706545865)
 * [Panthera (animal)](https://steamcommunity.com/sharedfiles/filedetails/?id=3695922285)
+* [PoppyField by Kaiser](https://steamcommunity.com/sharedfiles/filedetails/?id=3810904569)
 * [PSY_Emission](https://steamcommunity.com/sharedfiles/filedetails/?id=3593402107)
 * [PvZmoD_CustomisableZombies](https://steamcommunity.com/sharedfiles/filedetails/?id=2051775667)
 * [PvZmoD_Spawn_System](https://steamcommunity.com/sharedfiles/filedetails/?id=1772776141)
