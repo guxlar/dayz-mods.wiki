@@ -118,6 +118,7 @@
 * [SchanaModGlobalChat](https://steamcommunity.com/sharedfiles/filedetails/?id=2115602332)
 * [SchanaModParty](https://steamcommunity.com/sharedfiles/filedetails/?id=2075831381)
 * [ZA Outdoor Temperature HUD](https://steamcommunity.com/sharedfiles/filedetails/?id=3784490565)
+* [Zens Circle Map Markers](https://steamcommunity.com/sharedfiles/filedetails/?id=3819527045)
 * [zSpawnSelection](https://steamcommunity.com/sharedfiles/filedetails/?id=2017605880)
 
 ## Colecciones de artículos
