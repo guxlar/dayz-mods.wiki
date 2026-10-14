@@ -91,6 +91,7 @@
 * [SSM ITEMS](https://steamcommunity.com/sharedfiles/filedetails/?id=3603109956)
 * [SSM RADIO STATION](https://steamcommunity.com/sharedfiles/filedetails/?id=3556560781)
 * [STALKER Gauus-Gun [FREE]](https://steamcommunity.com/sharedfiles/filedetails/?id=3703460234)
+* [Stunt on These Bows](https://steamcommunity.com/sharedfiles/filedetails/?id=3817275759)
 * [TACSAT Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=1826378669)
 * [The Krig-6 AR](https://steamcommunity.com/sharedfiles/filedetails/?id=3773876006)
 * [TLC OLDSCHOOL GEAR](https://steamcommunity.com/sharedfiles/filedetails/?id=3582628129)
