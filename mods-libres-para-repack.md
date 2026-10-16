@@ -407,6 +407,7 @@
 * [SparkPlugPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=3125594402)
 * [SSM GAZ 21](https://steamcommunity.com/sharedfiles/filedetails/?id=3680384483)
 * [TP_Apoc_M1025](https://steamcommunity.com/sharedfiles/filedetails/?id=3737385977)
+* [TP_Apoc_Mustang](https://steamcommunity.com/sharedfiles/filedetails/?id=3820168532)
 * [TP_Apoc_Pickup](https://steamcommunity.com/sharedfiles/filedetails/?id=3738834788)
 * [TP_Apoc_SUV](https://steamcommunity.com/sharedfiles/filedetails/?id=3738839427)
 * [TP_Apoc_VehiclePack](https://steamcommunity.com/sharedfiles/filedetails/?id=3796104627)
