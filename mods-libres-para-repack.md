@@ -8,6 +8,7 @@
 * [PBOError2Discord](https://steamcommunity.com/sharedfiles/filedetails/?id=2569447494) If a version mismatch between the connecting player and the server PBO is detected a message will be sent to a Discord channel.
 * [Position Extractor by Lizard](https://steamcommunity.com/sharedfiles/filedetails/?id=3490267688) Easily obtain world coordinates of any position in the game.
 * [Zens Custom Hints](https://steamcommunity.com/sharedfiles/filedetails/?id=3579870653) Add new game hints to the loading screens, or replace the vanilla ones.
+
 ## Animales - infectados - desafios
 
 * [Animal Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3736703904)
@@ -79,6 +80,7 @@
 * [KATANA by.POTVORA Weapon (Free)](https://steamcommunity.com/sharedfiles/filedetails/?id=3575974676)
 * [MDC safe torch](https://steamcommunity.com/sharedfiles/filedetails/?id=3584103727)
 * [Melee Pack Light](https://steamcommunity.com/sharedfiles/filedetails/?id=3674303428)
+* [M10 Howitzer](https://steamcommunity.com/sharedfiles/filedetails/?id=3819734226)
 * [MK18 Mjolnïr](https://steamcommunity.com/sharedfiles/filedetails/?id=3619029347)
 * [More Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3582000212)
 * [Realistic Suppressors](https://steamcommunity.com/sharedfiles/filedetails/?id=3082801898)
