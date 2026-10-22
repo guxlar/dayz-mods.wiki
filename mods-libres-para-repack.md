@@ -360,6 +360,7 @@
 * [Thermal System](https://steamcommunity.com/sharedfiles/filedetails/?id=3160988657)
 * [Tree Shake](https://steamcommunity.com/sharedfiles/filedetails/?id=3545040196)
 * [Unlimited Stamina](https://steamcommunity.com/sharedfiles/filedetails/?id=3131502760)
+* [Voice instead of Morse code Badlands bunkers](https://steamcommunity.com/sharedfiles/filedetails/?id=3822328183)
 * [Zens Blood Trail](https://steamcommunity.com/sharedfiles/filedetails/?id=3412155287)
 * [Zens Building Options](https://steamcommunity.com/sharedfiles/filedetails/?id=3590351847)
 * [Zens Dirty Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3804193769)
