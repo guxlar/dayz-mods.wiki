@@ -16,6 +16,7 @@
 * [baby deer](https://steamcommunity.com/sharedfiles/filedetails/?id=2861702495)
 * [Baby farm animals](https://steamcommunity.com/sharedfiles/filedetails/?id=2833613278)
 * [Beetle_Capybara](https://steamcommunity.com/sharedfiles/filedetails/?id=3743945297)
+* [Beetle Zombie pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3822785089)
 * [Bers Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3437138388)
 * [Brainhead mutant](https://steamcommunity.com/sharedfiles/filedetails/?id=3812072716)
 * [Branch monster](https://steamcommunity.com/sharedfiles/filedetails/?id=3805656847)
