@@ -318,6 +318,7 @@
 * [ActionTeleport](https://steamcommunity.com/sharedfiles/filedetails/?id=3405070168)
 * [Askal DynamicBook](https://steamcommunity.com/sharedfiles/filedetails/?id=3566484693)
 * [Auto Trash Barrel](https://steamcommunity.com/sharedfiles/filedetails/?id=3516315677)
+* [Badlands_Desert_Clothing_HeatFix](https://steamcommunity.com/sharedfiles/filedetails/?id=3821486519)
 * [BloodSplatWall](https://steamcommunity.com/sharedfiles/filedetails/?id=3339203877)
 * [Check Pulse Removal](https://steamcommunity.com/sharedfiles/filedetails/?id=3081150669)
 * [CloseAllDoors](https://steamcommunity.com/sharedfiles/filedetails/?id=3614120809)
