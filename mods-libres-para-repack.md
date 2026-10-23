@@ -351,6 +351,7 @@
 * [Realistic Walking Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3483083122)
 * [RepairToPristine](https://steamcommunity.com/sharedfiles/filedetails/?id=3040805380)
 * [SFE: AutoClose Barrel](https://steamcommunity.com/sharedfiles/filedetails/?id=3456755491)
+* [Simple Ragdoll](https://steamcommunity.com/sharedfiles/filedetails/?id=3821465611)
 * [Skaerheim Public Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=3527740004)
 * [Spooky Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2706850422)
 * [Takistan_world_ambient](https://steamcommunity.com/sharedfiles/filedetails/?id=3023057475)
