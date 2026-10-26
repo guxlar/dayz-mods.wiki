@@ -411,6 +411,8 @@
 * [MAZ Truck](https://steamcommunity.com/sharedfiles/filedetails/?id=3085263093)
 * [MBM_ApocalypseTruck](https://steamcommunity.com/sharedfiles/filedetails/?id=3661300360)
 * [MBM_ApocalypticPAZ](https://steamcommunity.com/sharedfiles/filedetails/?id=3665166604)
+* [MBM_ChevySuburban1989](https://steamcommunity.com/sharedfiles/filedetails/?id=3320564967)
+* [MBM_GoKart](https://steamcommunity.com/sharedfiles/filedetails/?id=3456445155)
 * [MSFZ Landrover Defender](https://steamcommunity.com/sharedfiles/filedetails/?id=3321062194)
 * [NamantHs 1963 Beetle](https://steamcommunity.com/sharedfiles/filedetails/?id=3663509262)
 * [NamantHs BoxTruck](https://steamcommunity.com/sharedfiles/filedetails/?id=3618408142)
