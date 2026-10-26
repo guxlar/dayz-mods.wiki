@@ -52,6 +52,7 @@
 * [Radiation](https://steamcommunity.com/sharedfiles/filedetails/?id=3570307512)
 * [RareAnimals](https://steamcommunity.com/sharedfiles/filedetails/?id=2786823675)
 * [Red Winter Fresh Water Fish](https://steamcommunity.com/sharedfiles/filedetails/?id=3740498539)
+* [RideCamel](https://steamcommunity.com/sharedfiles/filedetails/?id=3826781984)
 * [Rotwitch](https://steamcommunity.com/sharedfiles/filedetails/?id=3813610492)
 * [Ruckz Air Drop](https://steamcommunity.com/sharedfiles/filedetails/?id=3544317064)
 * [SBGroup_Blind_Dead_Templar](https://steamcommunity.com/sharedfiles/filedetails/?id=3810839173)
