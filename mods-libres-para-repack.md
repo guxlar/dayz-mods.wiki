@@ -394,6 +394,7 @@
 
 * [4KBOSSKVehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=3369325490)
 * [4KBOSSKVehiclePackage](https://steamcommunity.com/sharedfiles/filedetails/?id=3387855369)
+* [4K-TukTuk](https://steamcommunity.com/sharedfiles/filedetails/?id=3248564210) 
 * [Advanced Car Lock](https://steamcommunity.com/sharedfiles/filedetails/?id=2949965220)
 * [Arma 2 Quad](https://steamcommunity.com/sharedfiles/filedetails/?id=3799875083)
 * [ArmA2 Trucks](https://steamcommunity.com/sharedfiles/filedetails/?id=3593276829)
