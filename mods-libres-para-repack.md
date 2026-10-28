@@ -152,7 +152,7 @@
 * [AllCountryFlags](https://steamcommunity.com/sharedfiles/filedetails/?id=2484538561)
 * [Askal InsuranceMod](https://steamcommunity.com/sharedfiles/filedetails/?id=3553577226)
 * [Askal MyMaintenanceMod](https://steamcommunity.com/sharedfiles/filedetails/?id=3553008383)
-* [Badlands Rebuild Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3824015261)
+* [Badlands Rebuild Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3824015261) Adds storage to rebuilt houses on Nasdara.
 * [BoomLay's Craftables](https://steamcommunity.com/sharedfiles/filedetails/?id=2850695680)
 * [BoomLay's Things](https://steamcommunity.com/sharedfiles/filedetails/?id=2860643107)
 * [Boomlays Things Inventory Fix 1.27](https://steamcommunity.com/sharedfiles/filedetails/?id=3434300728)
