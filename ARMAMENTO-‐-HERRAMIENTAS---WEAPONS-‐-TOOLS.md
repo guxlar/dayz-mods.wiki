@@ -1,5 +1,3 @@
-## ARMAMENTO - HERRAMIENTAS / WEAPONS - TOOLS
-
 * [Craftable Bone Knives](https://steamcommunity.com/sharedfiles/filedetails/?id=2264807884)
 * [CS Weapon Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3254331718)
 * [Dirty Fresh Melees](https://steamcommunity.com/sharedfiles/filedetails/?id=3265486133)
