@@ -1,5 +1,3 @@
-## CONSTRUCCIÓN - RAID DE BASES / BASE BUILDING - RAIDING
-
 * [AllCountryFlags](https://steamcommunity.com/sharedfiles/filedetails/?id=2484538561)
 * [Askal InsuranceMod](https://steamcommunity.com/sharedfiles/filedetails/?id=3553577226)
 * [Askal MyMaintenanceMod](https://steamcommunity.com/sharedfiles/filedetails/?id=3553008383)
