@@ -11,7 +11,7 @@
 * [Better Humvee Vanilla+ Rework](https://steamcommunity.com/sharedfiles/filedetails/?id=3783361682)
 * [BrigadaZ_Transport](https://steamcommunity.com/sharedfiles/filedetails/?id=3732494954)
 * [BXD_Guarani](https://steamcommunity.com/sharedfiles/filedetails/?id=3492739768)
-* [Car Jack Free](https://steamcommunity.com/sharedfiles/filedetails/?id=3825957006)
+* [Car Jack Free](https://steamcommunity.com/sharedfiles/filedetails/?id=3825957006): A car jack to put a vehicle back on its wheels.
 * [CompleteVehiclesSpawner](https://steamcommunity.com/sharedfiles/filedetails/?id=2880605282)
 * [FK Kraz 6322 6x6 Offroad Truck Repair](https://steamcommunity.com/sharedfiles/filedetails/?id=2958026616)
 * [Free Helicopters](https://steamcommunity.com/sharedfiles/filedetails/?id=2510772574)
