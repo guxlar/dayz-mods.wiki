@@ -49,6 +49,7 @@
 * [Treeman Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3430370675)
 * [Undead Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3429356963)
 * [Utopia Patrol Helicopter](https://steamcommunity.com/sharedfiles/filedetails/?id=3416966053)
+* [Velociraptor](https://steamcommunity.com/sharedfiles/filedetails/?id=3827642145): Velociraptor is a fast and dangerous prehistoric predator.
 * [Zen's Zombie Door Bangers](https://steamcommunity.com/sharedfiles/filedetails/?id=2932842394)
 * [Zens Treasure](https://steamcommunity.com/sharedfiles/filedetails/?id=3426979799)
 * [Zombie Eidolon](https://steamcommunity.com/sharedfiles/filedetails/?id=3662317842)
