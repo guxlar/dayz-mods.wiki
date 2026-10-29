@@ -1,5 +1,3 @@
-## ANIMALES - INFECTADOS - DESAFIOS / ANIMALS - INFECTED - CHALLENGES
-
 * [Animal Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3736703904)
 * [Animal SabertoothTiger](https://steamcommunity.com/sharedfiles/filedetails/?id=3804321145)
 * [baby deer](https://steamcommunity.com/sharedfiles/filedetails/?id=2861702495)
