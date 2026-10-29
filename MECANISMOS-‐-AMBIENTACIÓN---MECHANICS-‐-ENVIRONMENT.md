@@ -12,6 +12,7 @@
 * [CraftSystem](https://steamcommunity.com/sharedfiles/filedetails/?id=3626433444)
 * [creepysounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3611991381)
 * [Dynamic Ambient Sound System](https://steamcommunity.com/sharedfiles/filedetails/?id=3302539491)
+* [Earplug Free](https://steamcommunity.com/sharedfiles/filedetails/?id=3825954635)
 * [Enable Inventory In Vehicle ](https://steamcommunity.com/sharedfiles/filedetails/?id=3594596641)
 * [FireSpread](https://steamcommunity.com/sharedfiles/filedetails/?id=3614240785)
 * [Headshot Feedback](https://steamcommunity.com/sharedfiles/filedetails/?id=3657747578)
