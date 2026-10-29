@@ -1,5 +1,3 @@
-## CHAT - MAPA - NAVEGACIÓN - INTERFACE / CHAT - MAP - NAVIGATION - INTERFACE
-
 * [AreaAnnouncements](https://steamcommunity.com/sharedfiles/filedetails/?id=3718035516)
 * [Basic Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2270215132)
 * [BigBiertjeMap](https://steamcommunity.com/sharedfiles/filedetails/?id=3781814652)
