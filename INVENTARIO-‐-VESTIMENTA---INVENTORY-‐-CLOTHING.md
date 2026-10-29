@@ -1,5 +1,3 @@
-## INVENTARIO - VESTIMENTA / INVENTORY - CLOTHING
-
 * [Animated NVG Toggle](https://steamcommunity.com/sharedfiles/filedetails/?id=3465327854)
 * [AV Backpacks Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=3452947885)
 * [BetterClothing](https://steamcommunity.com/sharedfiles/filedetails/?id=2425550539)
