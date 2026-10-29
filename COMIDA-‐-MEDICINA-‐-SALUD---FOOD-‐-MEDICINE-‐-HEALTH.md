@@ -1,5 +1,3 @@
-## COMIDA - MEDICINA - SALUD / FOOD - MEDICINE - HEALTH
-
 * [Crafting Food](https://steamcommunity.com/sharedfiles/filedetails/?id=2874029657)
 * [Free_Ramen](https://steamcommunity.com/sharedfiles/filedetails/?id=3470416088)
 * [FreeTaco](https://steamcommunity.com/sharedfiles/filedetails/?id=3468946373)
