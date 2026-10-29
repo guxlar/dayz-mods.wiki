@@ -1,5 +1,3 @@
-## ADMINISTRACIÓN / ADMINISTRATION
-
 * [Admin Book](https://steamcommunity.com/sharedfiles/filedetails/?id=3360630821): An admin tool (book) that allows you to check items (classname, lifetime, condition...)
 * [Admin Clothing Set](https://steamcommunity.com/sharedfiles/filedetails/?id=1658025234): An admin clothing set for server owners.
 * [AdminGear](https://steamcommunity.com/sharedfiles/filedetails/?id=3169537990): Admin gear containing: Jacket, pants, belt.
