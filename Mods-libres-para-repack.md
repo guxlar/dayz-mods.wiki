@@ -1,3 +1,9 @@
+* [[Mods libres para repack|ADMINISTRACIÓN---ADMINISTRATION]]
+* [[Inventario de mods|inventario de mods]]
+
+
+
+
 ## Administración
 
 * [Admin Book](https://steamcommunity.com/sharedfiles/filedetails/?id=3360630821): An admin tool (book) that allows you to check items (classname, lifetime, condition...)
