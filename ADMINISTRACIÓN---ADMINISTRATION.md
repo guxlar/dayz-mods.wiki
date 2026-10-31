@@ -1,4 +1,5 @@
 * [Admin Book](https://steamcommunity.com/sharedfiles/filedetails/?id=3360630821): An admin tool (book) that allows you to check items (classname, lifetime, condition...)
+* [Admin Clothing ++](https://steamcommunity.com/sharedfiles/filedetails/?id=3827571277): Custom black ADMIN clothing, automatic Godmode & infinite Ammo, massive storage capacity, battery-free night vision, and built-in toxic gas protection.
 * [Admin Clothing Set](https://steamcommunity.com/sharedfiles/filedetails/?id=1658025234): An admin clothing set for server owners.
 * [AdminGear](https://steamcommunity.com/sharedfiles/filedetails/?id=3169537990): Admin gear containing: Jacket, pants, belt.
 * [MA Admin Gear](https://steamcommunity.com/sharedfiles/filedetails/?id=3019653049): Collection of admin clothing with lots of inventory space.
