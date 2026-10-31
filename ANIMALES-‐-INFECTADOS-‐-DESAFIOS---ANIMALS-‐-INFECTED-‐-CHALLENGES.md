@@ -42,6 +42,7 @@
 * [RideCamel](https://steamcommunity.com/sharedfiles/filedetails/?id=3826781984)
 * [Rotwitch](https://steamcommunity.com/sharedfiles/filedetails/?id=3813610492)
 * [Ruckz Air Drop](https://steamcommunity.com/sharedfiles/filedetails/?id=3544317064)
+* [RZ Mutants](https://steamcommunity.com/sharedfiles/filedetails/?id=3829720877): Mutants from STALKER 2 with their original models, animations and sounds.
 * [SBGroup_Blind_Dead_Templar](https://steamcommunity.com/sharedfiles/filedetails/?id=3810839173)
 * [SF KOTH](https://steamcommunity.com/sharedfiles/filedetails/?id=3726971390)
 * [SharkCrab](https://steamcommunity.com/sharedfiles/filedetails/?id=3808986116)
