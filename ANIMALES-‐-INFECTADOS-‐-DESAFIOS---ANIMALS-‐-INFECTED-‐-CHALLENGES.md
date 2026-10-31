@@ -47,6 +47,7 @@
 * [SF KOTH](https://steamcommunity.com/sharedfiles/filedetails/?id=3726971390)
 * [SharkCrab](https://steamcommunity.com/sharedfiles/filedetails/?id=3808986116)
 * [Spinosaurus](https://steamcommunity.com/sharedfiles/filedetails/?id=3817019149)
+* [Thieving Scarecrow](https://steamcommunity.com/sharedfiles/filedetails/?id=3828459020): A scarecrow that follows players and steals items.
 * [Treeman Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3430370675)
 * [Undead Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3429356963)
 * [Utopia Patrol Helicopter](https://steamcommunity.com/sharedfiles/filedetails/?id=3416966053)
