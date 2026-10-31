@@ -17,6 +17,7 @@
 * [Helicopter landing pad](https://steamcommunity.com/sharedfiles/filedetails/?id=2511742827)
 * [INVICTUZ_Barrel_Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3406014628)
 * [KM_WaterWell](https://steamcommunity.com/sharedfiles/filedetails/?id=3725562038)
+* [LockableVanillaContainers](https://steamcommunity.com/sharedfiles/filedetails/?id=3829108849):  Locker containers that can be opened/closed/locked.
 * [Mangal Barrel](https://steamcommunity.com/sharedfiles/filedetails/?id=3793531945)
 * [Medium 3 Storey Building](https://steamcommunity.com/sharedfiles/filedetails/?id=3259340794)
 * [More Containers V2](https://steamcommunity.com/sharedfiles/filedetails/?id=3450039079)
