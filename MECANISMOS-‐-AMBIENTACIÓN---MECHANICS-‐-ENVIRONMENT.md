@@ -9,6 +9,7 @@
 * [CloseAllDoors](https://steamcommunity.com/sharedfiles/filedetails/?id=3614120809)
 * [CoffeeFishingRemake](https://steamcommunity.com/sharedfiles/filedetails/?id=3391489038)
 * [Continuous Sawing](https://steamcommunity.com/sharedfiles/filedetails/?id=3531483533)
+* [Crafting Repair Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=3827409624): Craft every vanilla repair kit from basic items and decide yourself which recipes your server has.
 * [CraftSystem](https://steamcommunity.com/sharedfiles/filedetails/?id=3626433444)
 * [creepysounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3611991381)
 * [Dynamic Ambient Sound System](https://steamcommunity.com/sharedfiles/filedetails/?id=3302539491)
