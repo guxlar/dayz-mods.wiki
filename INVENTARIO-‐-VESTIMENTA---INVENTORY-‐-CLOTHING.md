@@ -38,6 +38,7 @@
 * [SSM BACKPACKS PACK](https://steamcommunity.com/sharedfiles/filedetails/?id=3717121806)
 * [StackAndResizeNoSeeds](https://steamcommunity.com/sharedfiles/filedetails/?id=3383366724)
 * [Takistan Clothing](https://steamcommunity.com/sharedfiles/filedetails/?id=2591370539)
+* [Topless Character FREE](https://steamcommunity.com/sharedfiles/filedetails/?id=3832102885): Allows players to remove their character's upper clothing, giving them the option to play topless.
 * [Track_Suit_ByHare](https://steamcommunity.com/sharedfiles/filedetails/?id=3606929853)
 * [Umbrella Clothing](https://steamcommunity.com/sharedfiles/filedetails/?id=2853118020)
 * [Unknown Ghillie Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2074403068)
