@@ -12,6 +12,7 @@
 * [Brutalist Building](https://steamcommunity.com/sharedfiles/filedetails/?id=3514809506)
 * [Brutalist Bus Stops](https://steamcommunity.com/sharedfiles/filedetails/?id=3593606434)
 * [Bubaku Doors](https://steamcommunity.com/sharedfiles/filedetails/?id=3676586330 )
+* [BuilderItems](https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491): allows server owners to have a much wider range of options when placing details on the map.
 * [Buildings from Mihalaych 1.30 Update](https://steamcommunity.com/sharedfiles/filedetails/?id=3821124332)
 * [Bunker Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3476021582)
 * [Car Showroom](https://steamcommunity.com/sharedfiles/filedetails/?id=3444549906)
