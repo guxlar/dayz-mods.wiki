@@ -46,6 +46,7 @@
 * [TF SortZ](https://steamcommunity.com/sharedfiles/filedetails/?id=3700981838)
 * [The Wish Well](https://steamcommunity.com/sharedfiles/filedetails/?id=3549578911)
 * [Thermal System](https://steamcommunity.com/sharedfiles/filedetails/?id=3160988657)
+* [Trader_Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3487203257):  allows you to place an Object Speaker at trader locations that plays music in the background.
 * [Tree Shake](https://steamcommunity.com/sharedfiles/filedetails/?id=3545040196)
 * [Unlimited Stamina](https://steamcommunity.com/sharedfiles/filedetails/?id=3131502760)
 * [Voice instead of Morse code Badlands bunkers](https://steamcommunity.com/sharedfiles/filedetails/?id=3822328183)
