@@ -28,6 +28,7 @@
 * [MoneyRewardSystem](https://steamcommunity.com/sharedfiles/filedetails/?id=3647885059)
 * [Mutant/Zombie Spawn System](https://steamcommunity.com/sharedfiles/filedetails/?id=3551827469)
 * [No Force Weapon Raise](https://steamcommunity.com/sharedfiles/filedetails/?id=2098390861)
+* [Project_Audio](https://steamcommunity.com/sharedfiles/filedetails/?id=3779323931): Place music and sound events at world positions with synced playback for every player in the zone.
 * [ProTraction](https://steamcommunity.com/sharedfiles/filedetails/?id=3656437172)
 * [PVE_System](https://steamcommunity.com/sharedfiles/filedetails/?id=3547431214)
 * [PVEZ](https://steamcommunity.com/sharedfiles/filedetails/?id=1878060278)
