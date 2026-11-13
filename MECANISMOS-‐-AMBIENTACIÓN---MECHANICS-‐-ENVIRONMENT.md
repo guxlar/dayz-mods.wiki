@@ -22,6 +22,7 @@
 * [Inmersive Notes](https://steamcommunity.com/sharedfiles/filedetails/?id=3649895294)
 * [Inventory While Swimming](https://steamcommunity.com/sharedfiles/filedetails/?id=2656166388)
 * [Lamp_Stove_Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3661355983)
+* [MER Main Menu Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3833889251)
 * [MapLink Hive](https://steamcommunity.com/sharedfiles/filedetails/?id=3478983598)
 * [MHOTeleporter](https://steamcommunity.com/sharedfiles/filedetails/?id=3534207167)
 * [MoneyRewardSystem](https://steamcommunity.com/sharedfiles/filedetails/?id=3647885059)
