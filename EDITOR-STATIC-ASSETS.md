@@ -28,6 +28,7 @@
 * [Fishy Log Cabin](https://steamcommunity.com/sharedfiles/filedetails/?id=3479375054)
 * [Flickering _StreetLights](https://steamcommunity.com/sharedfiles/filedetails/?id=3486077541)
 * [ForeverBurningBarrel](https://steamcommunity.com/sharedfiles/filedetails/?id=3769652828)
+* [Full Assets for DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=3839255933): 134 structures: 91 from Chernarus, 20 from Livonia, 10 from Nasdara and 13 from Sakhal. 
 * [GSC Gameworld Assets 2026](https://steamcommunity.com/sharedfiles/filedetails/?id=3711012403)
 * [Hospital Building](https://steamcommunity.com/sharedfiles/filedetails/?id=3502745090)
 * [House](https://steamcommunity.com/sharedfiles/filedetails/?id=3683009926)
