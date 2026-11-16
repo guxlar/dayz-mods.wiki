@@ -20,11 +20,9 @@
 * [Red9 Upgraded](https://steamcommunity.com/sharedfiles/filedetails/?id=3576173446)
 * [Snipex m100](https://steamcommunity.com/sharedfiles/filedetails/?id=3617588425)
 * [SSM ITEMS](https://steamcommunity.com/sharedfiles/filedetails/?id=3603109956)
-* [SSM RADIO STATION](https://steamcommunity.com/sharedfiles/filedetails/?id=3556560781)
 * [STALKER Gauus-Gun [FREE]](https://steamcommunity.com/sharedfiles/filedetails/?id=3703460234)
 * [Status Monitor](https://steamcommunity.com/sharedfiles/filedetails/?id=3827511309): Replaces the status bar with a single easy-to-read screen.
 * [Stunt on These Bows](https://steamcommunity.com/sharedfiles/filedetails/?id=3817275759)
-* [TACSAT Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=1826378669)
 * [The Krig-6 AR](https://steamcommunity.com/sharedfiles/filedetails/?id=3773876006)
 * [TLC OLDSCHOOL GEAR](https://steamcommunity.com/sharedfiles/filedetails/?id=3582628129)
 * [ToggleNVG](https://steamcommunity.com/sharedfiles/filedetails/?id=3737327151)
