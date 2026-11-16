@@ -1,0 +1,16 @@
+* [Creepysounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3611991381)
+* [Dynamic Ambient Sound System](https://steamcommunity.com/sharedfiles/filedetails/?id=3302539491)
+* [Earplug Free](https://steamcommunity.com/sharedfiles/filedetails/?id=3825954635): Earplugs silence at the press of a key.
+* [Free Music Player](https://steamcommunity.com/sharedfiles/filedetails/?id=3840103927)
+* [MER Main Menu Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3833889251)
+* [Project_Audio](https://steamcommunity.com/sharedfiles/filedetails/?id=3779323931): Place music and sound events at world positions with synced playback for every player in the zone.
+* [Radio Notification Sounds for Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3219767181)
+* [Realistic Walking Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=3483083122)
+* [Skaerheim Public Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=3527740004)
+* [Spooky Sounds](https://steamcommunity.com/sharedfiles/filedetails/?id=2706850422)
+* [SSM RADIO STATION](https://steamcommunity.com/sharedfiles/filedetails/?id=3556560781)
+* [TACSAT Radio](https://steamcommunity.com/sharedfiles/filedetails/?id=1826378669)
+* [Takistan_world_ambient](https://steamcommunity.com/sharedfiles/filedetails/?id=3023057475)
+* [Trader_Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3487203257):  allows you to place an Object Speaker at trader locations that plays music in the background.
+* [Voice instead of Morse code Badlands bunkers](https://steamcommunity.com/sharedfiles/filedetails/?id=3822328183)
+* [Zombie Sounds Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3800191440)
