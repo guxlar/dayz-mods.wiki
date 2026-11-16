@@ -6,6 +6,7 @@
 * [ArmA 2 Props](https://steamcommunity.com/sharedfiles/filedetails/?id=2372711017)
 * [ArrakisLadders](https://steamcommunity.com/sharedfiles/filedetails/?id=2589705879)
 * [Azrael's Horrible Objects (free)](https://steamcommunity.com/sharedfiles/filedetails/?id=3571602199)
+* [Black Ridge Cabin](https://steamcommunity.com/sharedfiles/filedetails/?id=3839818280): Black Ridge Cabin with a fireplace.
 * [Block Building](https://steamcommunity.com/sharedfiles/filedetails/?id=3652964249)
 * [BLR GUNSHOP](https://steamcommunity.com/sharedfiles/filedetails/?id=3148057305)
 * [BohemiasLadders](https://steamcommunity.com/sharedfiles/filedetails/?id=3390436662)
@@ -30,6 +31,7 @@
 * [ForeverBurningBarrel](https://steamcommunity.com/sharedfiles/filedetails/?id=3769652828)
 * [Full Assets for DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=3839255933): 134 structures: 91 from Chernarus, 20 from Livonia, 10 from Nasdara and 13 from Sakhal. 
 * [GSC Gameworld Assets 2026](https://steamcommunity.com/sharedfiles/filedetails/?id=3711012403)
+* [Hollow Pine Lodge](https://steamcommunity.com/sharedfiles/filedetails/?id=3839832733): Hollow Pine Lodge with a fireplace.
 * [Hospital Building](https://steamcommunity.com/sharedfiles/filedetails/?id=3502745090)
 * [House](https://steamcommunity.com/sharedfiles/filedetails/?id=3683009926)
 * [IronhordeLighting](https://steamcommunity.com/sharedfiles/filedetails/?id=3726714048)
