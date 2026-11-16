@@ -1,5 +1,3 @@
-## MECANISMOS - AMBIENTACIÓN / MECHANICS - ENVIRONMENT
-
 * [ActionTeleport](https://steamcommunity.com/sharedfiles/filedetails/?id=3405070168)
 * [Askal DynamicBook](https://steamcommunity.com/sharedfiles/filedetails/?id=3566484693)
 * [Auto Trash Barrel](https://steamcommunity.com/sharedfiles/filedetails/?id=3516315677)
