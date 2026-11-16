@@ -1,3 +1,4 @@
+* [A Frame Fishing Cabin with Fireplace](https://steamcommunity.com/sharedfiles/filedetails/?id=3839812599)
 * [A-Frame-House](https://steamcommunity.com/sharedfiles/filedetails/?id=3414548267)
 * [Abandoned Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3658225595)
 * [American Road Signs](https://steamcommunity.com/sharedfiles/filedetails/?id=3475469290)
