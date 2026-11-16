@@ -16,6 +16,7 @@
 * [Earplug Free](https://steamcommunity.com/sharedfiles/filedetails/?id=3825954635): Earplugs silence at the press of a key.
 * [Enable Inventory In Vehicle ](https://steamcommunity.com/sharedfiles/filedetails/?id=3594596641)
 * [FireSpread](https://steamcommunity.com/sharedfiles/filedetails/?id=3614240785)
+* [Free Music Player](https://steamcommunity.com/sharedfiles/filedetails/?id=3840103927)
 * [Headshot Feedback](https://steamcommunity.com/sharedfiles/filedetails/?id=3657747578)
 * [Heat Guard](https://steamcommunity.com/sharedfiles/filedetails/?id=3350862329)
 * [Improved Weapon Raise](https://steamcommunity.com/sharedfiles/filedetails/?id=3614263090)
