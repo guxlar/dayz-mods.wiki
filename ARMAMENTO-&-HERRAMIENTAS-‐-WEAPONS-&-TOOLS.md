@@ -14,6 +14,7 @@
 * [Melee Pack Light](https://steamcommunity.com/sharedfiles/filedetails/?id=3674303428)
 * [MK18 Mjolnïr](https://steamcommunity.com/sharedfiles/filedetails/?id=3619029347)
 * [More Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3582000212)
+* [NightVision](https://steamcommunity.com/sharedfiles/filedetails/?id=3840915317): Removes the black NVG frames, adds a color mode and a thermal mode where living creatures glow.
 * [Realistic Suppressors](https://steamcommunity.com/sharedfiles/filedetails/?id=3082801898)
 * [Realistic Versatile Suppressors](https://steamcommunity.com/sharedfiles/filedetails/?id=3192752510)
 * [Realistic Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3193673221)
