@@ -1,6 +1,7 @@
 * [AreaAnnouncements](https://steamcommunity.com/sharedfiles/filedetails/?id=3718035516)
 * [Basic Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2270215132)
 * [BigBiertjeMap](https://steamcommunity.com/sharedfiles/filedetails/?id=3781814652)
+* [Carim](https://steamcommunity.com/sharedfiles/filedetails/?id=3468061029): Autorun, Chat, Compass, Map, Nametags, Party.
 * [Expansion GPS Navigation](https://steamcommunity.com/sharedfiles/filedetails/?id=3760788245)
 * [GlobalChatPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=3471358849)
 * [HUD Colours](https://steamcommunity.com/sharedfiles/filedetails/?id=3534474066)
