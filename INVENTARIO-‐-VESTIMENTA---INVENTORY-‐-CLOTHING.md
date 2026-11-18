@@ -7,6 +7,7 @@
 * [BMF CyberWarrior Cloth Free](https://steamcommunity.com/sharedfiles/filedetails/?id=3811259976)
 * [Building Backpack](https://steamcommunity.com/sharedfiles/filedetails/?id=3668253997)
 * [Chestholster Armband](https://steamcommunity.com/sharedfiles/filedetails/?id=3365268769)
+* [DAG_TatooStudio](https://steamcommunity.com/sharedfiles/filedetails/?id=3840160959): Customize your character with tattoos.
 * [DBR_BearJacket](https://steamcommunity.com/sharedfiles/filedetails/?id=3465607011)
 * [Dirty Fresh Drip](https://steamcommunity.com/sharedfiles/filedetails/?id=3305117190)
 * [DOODS Clothing](https://steamcommunity.com/sharedfiles/filedetails/?id=2646584187)
