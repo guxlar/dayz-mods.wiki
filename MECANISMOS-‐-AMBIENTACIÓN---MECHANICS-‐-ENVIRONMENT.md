@@ -9,6 +9,8 @@
 * [Continuous Sawing](https://steamcommunity.com/sharedfiles/filedetails/?id=3531483533)
 * [Crafting Repair Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=3827409624): Craft every vanilla repair kit from basic items and decide yourself which recipes your server has.
 * [CraftSystem](https://steamcommunity.com/sharedfiles/filedetails/?id=3626433444)
+* [DAG_AnimalSkinning](https://steamcommunity.com/sharedfiles/filedetails/?id=3371242112)
+* [DAG_ZombiSkinning](https://steamcommunity.com/sharedfiles/filedetails/?id=3375569942) 
 * [Enable Inventory In Vehicle ](https://steamcommunity.com/sharedfiles/filedetails/?id=3594596641)
 * [FireSpread](https://steamcommunity.com/sharedfiles/filedetails/?id=3614240785)
 * [Headshot Feedback](https://steamcommunity.com/sharedfiles/filedetails/?id=3657747578)
