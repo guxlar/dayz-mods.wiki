@@ -12,6 +12,8 @@
 * [DAG_AnimalSkinning](https://steamcommunity.com/sharedfiles/filedetails/?id=3371242112)
 * [DAG_ZombiSkinning](https://steamcommunity.com/sharedfiles/filedetails/?id=3375569942) 
 * [Enable Inventory In Vehicle ](https://steamcommunity.com/sharedfiles/filedetails/?id=3594596641)
+* [Fight Style Boxing - Free](https://steamcommunity.com/sharedfiles/filedetails/?id=3842931431)
+* [Fight Style Kickboxing - Free](https://steamcommunity.com/sharedfiles/filedetails/?id=3843857672)
 * [FireSpread](https://steamcommunity.com/sharedfiles/filedetails/?id=3614240785)
 * [Headshot Feedback](https://steamcommunity.com/sharedfiles/filedetails/?id=3657747578)
 * [Heat Guard](https://steamcommunity.com/sharedfiles/filedetails/?id=3350862329)
