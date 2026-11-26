@@ -32,6 +32,7 @@
 * [NamantHs BoxTruck](https://steamcommunity.com/sharedfiles/filedetails/?id=3618408142)
 * [OGNoVehicleDamage](https://steamcommunity.com/sharedfiles/filedetails/?id=3263034626)
 * [ProTraction](https://steamcommunity.com/sharedfiles/filedetails/?id=3656437172)
+* [RailPilotAI](https://steamcommunity.com/sharedfiles/filedetails/?id=3843571678): runs a six-car train on a continuous loop around Chernarus.
 * [SparkPlugPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=3125594402)
 * [SSM GAZ 21](https://steamcommunity.com/sharedfiles/filedetails/?id=3680384483)
 * [TP_Apoc_M1025](https://steamcommunity.com/sharedfiles/filedetails/?id=3737385977)
