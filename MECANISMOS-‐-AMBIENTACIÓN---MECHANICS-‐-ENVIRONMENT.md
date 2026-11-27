@@ -6,6 +6,7 @@
 * [Check Pulse Removal](https://steamcommunity.com/sharedfiles/filedetails/?id=3081150669)
 * [CloseAllDoors](https://steamcommunity.com/sharedfiles/filedetails/?id=3614120809)
 * [CoffeeFishingRemake](https://steamcommunity.com/sharedfiles/filedetails/?id=3391489038)
+* [Concealment](https://steamcommunity.com/sharedfiles/filedetails/?id=3837280808): Hide from the infected. crouch in a bush or lie in tall grass, stay still, and the infected have to get much closer before they spot you. 
 * [Continuous Sawing](https://steamcommunity.com/sharedfiles/filedetails/?id=3531483533)
 * [Crafting Repair Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=3827409624): Craft every vanilla repair kit from basic items and decide yourself which recipes your server has.
 * [CraftSystem](https://steamcommunity.com/sharedfiles/filedetails/?id=3626433444)
