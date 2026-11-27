@@ -8,6 +8,7 @@
 * [IronhordeGPSCompass](https://steamcommunity.com/sharedfiles/filedetails/?id=3732124879)
 * [IronhordeWelcomeMessage](https://steamcommunity.com/sharedfiles/filedetails/?id=3723248277)
 * [NotificationsSystem](https://steamcommunity.com/sharedfiles/filedetails/?id=3624261153)
+* [Oasis HUD](https://steamcommunity.com/sharedfiles/filedetails/?id=3843373922): A status HUD with a Middle Eastern look.
 * [PARTY_MODs](https://steamcommunity.com/sharedfiles/filedetails/?id=3688851331)
 * [SchanaModCompass](https://steamcommunity.com/sharedfiles/filedetails/?id=2067834152)
 * [SchanaModGlobalChat](https://steamcommunity.com/sharedfiles/filedetails/?id=2115602332)
