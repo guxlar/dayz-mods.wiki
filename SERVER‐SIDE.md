@@ -9,5 +9,6 @@
 * [LogTrimmer](https://steamcommunity.com/sharedfiles/filedetails/?id=3497029887)
 * [Real Metabolism](https://steamcommunity.com/sharedfiles/filedetails/?id=2257762364)
 * [SpawnerBubaku](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670)
+* [Webhook server mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3718344118): Track what player do on your server and send all information to your selected discord channel.
 * [Zens New Year Fireworks](https://steamcommunity.com/sharedfiles/filedetails/?id=3122332474)
 * [Zens Slope Stamina](https://steamcommunity.com/sharedfiles/filedetails/?id=3614397947)
