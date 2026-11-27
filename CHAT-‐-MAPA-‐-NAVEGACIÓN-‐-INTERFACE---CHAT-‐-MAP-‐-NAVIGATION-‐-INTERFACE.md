@@ -13,6 +13,7 @@
 * [SchanaModCompass](https://steamcommunity.com/sharedfiles/filedetails/?id=2067834152)
 * [SchanaModGlobalChat](https://steamcommunity.com/sharedfiles/filedetails/?id=2115602332)
 * [SchanaModParty](https://steamcommunity.com/sharedfiles/filedetails/?id=2075831381)
+* [Sixth Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=3822799971): A faint glow at the edge of your screen hints at what's nearby.
 * [ZA Outdoor Temperature HUD](https://steamcommunity.com/sharedfiles/filedetails/?id=3784490565)
 * [Zens Circle Map Markers](https://steamcommunity.com/sharedfiles/filedetails/?id=3819527045)
 * [Zens Map Fog](https://steamcommunity.com/sharedfiles/filedetails/?id=3812433283)
