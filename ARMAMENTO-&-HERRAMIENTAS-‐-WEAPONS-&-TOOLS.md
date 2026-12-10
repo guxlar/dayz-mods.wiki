@@ -8,8 +8,9 @@
 * [Generic_Gunplay](https://steamcommunity.com/sharedfiles/filedetails/?id=3767837404)
 * [Glock18](https://steamcommunity.com/sharedfiles/filedetails/?id=3181027730)
 * [HuntingScope+](https://steamcommunity.com/sharedfiles/filedetails/?id=2673199878)
-* [KATANA by.POTVORA Weapon (Free)](https://steamcommunity.com/sharedfiles/filedetails/?id=3575974676)
+* [KATANA by POTVORA Weapon (Free)](https://steamcommunity.com/sharedfiles/filedetails/?id=3575974676)
 * [M10 Howitzer](https://steamcommunity.com/sharedfiles/filedetails/?id=3819734226)
+* [M14 Auto](https://steamcommunity.com/sharedfiles/filedetails/?id=3104909926): adds 'full auto' mode to the M14 rifle.
 * [MDC safe torch](https://steamcommunity.com/sharedfiles/filedetails/?id=3584103727)
 * [Melee Pack Light](https://steamcommunity.com/sharedfiles/filedetails/?id=3674303428)
 * [MK18 Mjolnïr](https://steamcommunity.com/sharedfiles/filedetails/?id=3619029347)
