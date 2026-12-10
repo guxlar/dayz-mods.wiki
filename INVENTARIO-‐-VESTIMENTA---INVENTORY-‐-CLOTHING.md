@@ -20,6 +20,7 @@
 * [HARDCORE BACKPACK PLUS](https://steamcommunity.com/sharedfiles/filedetails/?id=3749425149)
 * [HellFire_Gaming_Ranger_Clothing](https://steamcommunity.com/sharedfiles/filedetails/?id=3752457680)
 * [HellfireGaming_Bloody_Clothing](https://steamcommunity.com/sharedfiles/filedetails/?id=3753664902)
+* [IronhordeBikeInventory](https://steamcommunity.com/sharedfiles/filedetails/?id=3810173790): Adds usable cargo inventory to the existing Dayz v1.30+ motorbikes.
 * [LightweightCamo](https://steamcommunity.com/sharedfiles/filedetails/?id=3657785230)
 * [MordorTac Winter Balaclava Vader](https://steamcommunity.com/sharedfiles/filedetails/?id=3356686549)
 * [More Durable Clothing](https://steamcommunity.com/sharedfiles/filedetails/?id=3431208074)
