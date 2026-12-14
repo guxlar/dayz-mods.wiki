@@ -32,5 +32,6 @@
 * [TrashBin](https://steamcommunity.com/sharedfiles/filedetails/?id=3483568526)
 * [VVN_Mini_house_with_a_garage](https://steamcommunity.com/sharedfiles/filedetails/?id=3743110989)
 * [VVN_Wind_generator](https://steamcommunity.com/sharedfiles/filedetails/?id=3603995798)
+* [Water Tank](https://steamcommunity.com/sharedfiles/filedetails/?id=3850655542): Five water tanks you can place anywhere, in three versions: normal, static and rain.
 * [Wooden Chalk Sign Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3635109929)
 * [Zen's Discord API + Raid Alarm](https://steamcommunity.com/sharedfiles/filedetails/?id=3297571122)
