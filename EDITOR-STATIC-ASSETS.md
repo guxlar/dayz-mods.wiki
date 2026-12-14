@@ -20,6 +20,7 @@
 * [Car Showroom](https://steamcommunity.com/sharedfiles/filedetails/?id=3444549906)
 * [Chernobyl Zone Building](https://steamcommunity.com/sharedfiles/filedetails/?id=2810714821)
 * [Chernobyl Zone Building](https://steamcommunity.com/sharedfiles/filedetails/?id=2810714821)
+* [Classic Buildings](https://steamcommunity.com/sharedfiles/filedetails/?id=3841446428): 92 classic Sahrani-style buildings for DayZ map makers and the DayZ Editor.
 * [Container Cabin Blue](https://steamcommunity.com/sharedfiles/filedetails/?id=3436274364)
 * [Cottage with Fireplace](https://steamcommunity.com/sharedfiles/filedetails/?id=3253678483)
 * [CS Base Building Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=3225108580)
