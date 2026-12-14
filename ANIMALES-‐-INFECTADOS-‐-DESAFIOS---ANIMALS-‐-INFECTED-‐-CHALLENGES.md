@@ -49,6 +49,7 @@
 * [SF KOTH](https://steamcommunity.com/sharedfiles/filedetails/?id=3726971390)
 * [Shaman](https://steamcommunity.com/sharedfiles/filedetails/?id=3839734693): a dangerous undead sorcerer who hunts players, mutters spells and attacks from a distance with magic orbs, and hits hard with its claws up close.
 * [SharkCrab](https://steamcommunity.com/sharedfiles/filedetails/?id=3808986116)
+* [Sobbing Angels](https://steamcommunity.com/sharedfiles/filedetails/?id=3853229819): Weathered stone angels stand in and around the churches of the map. They look like any other cemetery statue until you turn your back.
 * [Spinosaurus](https://steamcommunity.com/sharedfiles/filedetails/?id=3817019149)
 * [Thieving Scarecrow](https://steamcommunity.com/sharedfiles/filedetails/?id=3828459020): A scarecrow that follows players and steals items.
 * [Treeman Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3430370675)
