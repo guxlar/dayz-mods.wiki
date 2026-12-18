@@ -41,6 +41,7 @@
 * [TF SortZ](https://steamcommunity.com/sharedfiles/filedetails/?id=3700981838)
 * [The Wish Well](https://steamcommunity.com/sharedfiles/filedetails/?id=3549578911)
 * [Thermal System](https://steamcommunity.com/sharedfiles/filedetails/?id=3160988657)
+* [Tornado](https://steamcommunity.com/sharedfiles/filedetails/?id=3857718427)
 * [Tree Shake](https://steamcommunity.com/sharedfiles/filedetails/?id=3545040196)
 * [Unlimited Stamina](https://steamcommunity.com/sharedfiles/filedetails/?id=3131502760)
 * [Zens Blood Trail](https://steamcommunity.com/sharedfiles/filedetails/?id=3412155287)
