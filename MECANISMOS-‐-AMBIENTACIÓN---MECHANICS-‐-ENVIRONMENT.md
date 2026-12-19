@@ -23,7 +23,8 @@
 * [Inmersive Notes](https://steamcommunity.com/sharedfiles/filedetails/?id=3649895294)
 * [Inventory While Swimming](https://steamcommunity.com/sharedfiles/filedetails/?id=2656166388)
 * [Lamp_Stove_Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3661355983)
-* [MapLink Hive](https://steamcommunity.com/sharedfiles/filedetails/?id=3478983598)
+* [MagCheckPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=3857352871)
+* [MapLink Hive](https://steamcommunity.com/sharedfiles/filedetails/?id=3478983598): exact bullet counters on your HUD, every vanilla firearm has its own inspection animation.
 * [MHOTeleporter](https://steamcommunity.com/sharedfiles/filedetails/?id=3534207167)
 * [MoneyRewardSystem](https://steamcommunity.com/sharedfiles/filedetails/?id=3647885059)
 * [Mutant/Zombie Spawn System](https://steamcommunity.com/sharedfiles/filedetails/?id=3551827469)
