@@ -1,6 +1,7 @@
 * [A Frame Fishing Cabin with Fireplace](https://steamcommunity.com/sharedfiles/filedetails/?id=3839812599)
 * [A-Frame-House](https://steamcommunity.com/sharedfiles/filedetails/?id=3414548267)
 * [Abandoned Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3658225595)
+* [Air Military Base Nasdara Mapping](https://steamcommunity.com/sharedfiles/filedetails/?id=3856005739)
 * [American Road Signs](https://steamcommunity.com/sharedfiles/filedetails/?id=3475469290)
 * [Ancient_ruin](https://steamcommunity.com/sharedfiles/filedetails/?id=3415279352)
 * [ApartmentRow](https://steamcommunity.com/sharedfiles/filedetails/?id=3785309275)
