@@ -41,4 +41,5 @@
 * [TP_Apoc_SUV](https://steamcommunity.com/sharedfiles/filedetails/?id=3738839427)
 * [TP_Apoc_VehiclePack](https://steamcommunity.com/sharedfiles/filedetails/?id=3796104627)
 * [TP_MaverickX3](https://steamcommunity.com/sharedfiles/filedetails/?id=3680127339)
+* [Vehicle Fortifications](https://steamcommunity.com/sharedfiles/filedetails/?id=3859195785): Build steel reinforcements on six vanilla DayZ vehicles using sheet metal, nails and a hammer.
 * [zBikeSpawner](https://steamcommunity.com/sharedfiles/filedetails/?id=3350906272)
