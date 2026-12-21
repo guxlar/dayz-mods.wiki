@@ -40,7 +40,7 @@
 * [PvZmoD_TheDarkHorde](https://steamcommunity.com/sharedfiles/filedetails/?id=2007900691)
 * [Radiation](https://steamcommunity.com/sharedfiles/filedetails/?id=3570307512)
 * [RareAnimals](https://steamcommunity.com/sharedfiles/filedetails/?id=2786823675)
-* [Red Winter Fresh Water Fish](https://steamcommunity.com/sharedfiles/filedetails/?id=3740498539)
+* [Red Winter Fresh Water Fish](https://steamcommunity.com/sharedfiles/filedetails/?id=3740498539): adds more fresh water fish to maps.
 * [RideCamel](https://steamcommunity.com/sharedfiles/filedetails/?id=3826781984)
 * [Rotwitch](https://steamcommunity.com/sharedfiles/filedetails/?id=3813610492)
 * [Ruckz Air Drop](https://steamcommunity.com/sharedfiles/filedetails/?id=3544317064)
