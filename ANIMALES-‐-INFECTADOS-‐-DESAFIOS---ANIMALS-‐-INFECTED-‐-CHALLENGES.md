@@ -53,6 +53,7 @@
 * [Spinosaurus](https://steamcommunity.com/sharedfiles/filedetails/?id=3817019149)
 * [Thieving Scarecrow](https://steamcommunity.com/sharedfiles/filedetails/?id=3828459020): A scarecrow that follows players and steals items.
 * [Treeman Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3430370675)
+* [UMT_Spiders](https://steamcommunity.com/sharedfiles/filedetails/?id=3858725600): Adds 10 unique giant spiders to the game.
 * [Undead Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3429356963)
 * [Utopia Patrol Helicopter](https://steamcommunity.com/sharedfiles/filedetails/?id=3416966053)
 * [Velociraptor](https://steamcommunity.com/sharedfiles/filedetails/?id=3827642145): Velociraptor is a fast and dangerous prehistoric predator.
