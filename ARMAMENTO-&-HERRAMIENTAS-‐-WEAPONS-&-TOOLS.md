@@ -15,6 +15,8 @@
 * [Melee Pack Light](https://steamcommunity.com/sharedfiles/filedetails/?id=3674303428)
 * [MK18 Mjolnïr](https://steamcommunity.com/sharedfiles/filedetails/?id=3619029347)
 * [More Attachments](https://steamcommunity.com/sharedfiles/filedetails/?id=3582000212)
+* [MTVM - Ammo](https://steamcommunity.com/workshop/filedetails/?id=3843276988): A standalone, drop-in rifle ammunition expansion.
+* [MTVM - MRP](https://steamcommunity.com/sharedfiles/filedetails/?id=3856996783): Modular Rifle Platform (MRP) brings a complete modular weapon progression system.
 * [NightVision](https://steamcommunity.com/sharedfiles/filedetails/?id=3840915317): Removes the black NVG frames, adds a color mode and a thermal mode where living creatures glow.
 * [Realistic Suppressors](https://steamcommunity.com/sharedfiles/filedetails/?id=3082801898)
 * [Realistic Versatile Suppressors](https://steamcommunity.com/sharedfiles/filedetails/?id=3192752510)
