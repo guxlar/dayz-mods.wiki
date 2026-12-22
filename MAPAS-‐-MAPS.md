@@ -1,1 +1,1 @@
-*[Stuart Island](https://steamcommunity.com/sharedfiles/filedetails/?id=1936423383)
+* [Stuart Island](https://steamcommunity.com/sharedfiles/filedetails/?id=1936423383)
