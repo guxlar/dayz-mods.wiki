@@ -1,3 +1,4 @@
+* [Chedaki_Map](https://steamcommunity.com/sharedfiles/filedetails/?id=3778872483): 5k x 5k remastered Utes Arma Map larger with extras, undergorund bunkers, cave hideouts.
 * [Netotmir](https://steamcommunity.com/sharedfiles/filedetails/?id=3810482532): 20x20 km wilderness map created by PACCBET.
 * [Netotmir Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2916109619)
 * [Stuart Island](https://steamcommunity.com/sharedfiles/filedetails/?id=1936423383)
