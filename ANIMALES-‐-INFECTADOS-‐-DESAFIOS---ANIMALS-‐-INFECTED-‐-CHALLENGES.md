@@ -27,7 +27,7 @@
 * [HardlineItemSystem](https://steamcommunity.com/sharedfiles/filedetails/?id=3631539582)
 * [Hercul Mutant Creature](https://steamcommunity.com/sharedfiles/filedetails/?id=3428498624)
 * [hogger](https://steamcommunity.com/sharedfiles/filedetails/?id=2854447532)
-* [IronhordeBandits](https://steamcommunity.com/sharedfiles/filedetails/?id=3739257978)
+* [IronhordeBandits](https://steamcommunity.com/sharedfiles/filedetails/?id=3861563106)
 * [Jeni's Farm Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=3837048311): adds various farm animals (cows, goats, sheep, pigs and chickens).
 * [Jeni's Rabbit Farm](https://steamcommunity.com/sharedfiles/filedetails/?id=3844184602): A small, self-contained rabbit farm.
 * [NoxZ Car Drop](https://steamcommunity.com/sharedfiles/filedetails/?id=3706545865)
