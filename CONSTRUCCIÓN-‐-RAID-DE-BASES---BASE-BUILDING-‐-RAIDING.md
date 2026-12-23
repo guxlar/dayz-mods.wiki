@@ -11,6 +11,7 @@
 * [Code Lockable Starter Shed 1.29 compatible](https://steamcommunity.com/sharedfiles/filedetails/?id=3636106243)
 * [Container Cabins](https://steamcommunity.com/sharedfiles/filedetails/?id=3245992656)
 * [Continuous Sawing](https://steamcommunity.com/sharedfiles/filedetails/?id=3531483533)
+* [CraftSystem](https://steamcommunity.com/sharedfiles/filedetails/?id=3626433444): configurable crafting system
 * [Demonz_4k_Barrels](https://steamcommunity.com/sharedfiles/filedetails/?id=3741819627)
 * [Dirty Fresh Cabins](https://steamcommunity.com/sharedfiles/filedetails/?id=3332549686)
 * [Forever_Burning_Campfire](https://steamcommunity.com/sharedfiles/filedetails/?id=1890912719)
