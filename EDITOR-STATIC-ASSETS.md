@@ -33,6 +33,7 @@
 * [Flickering _StreetLights](https://steamcommunity.com/sharedfiles/filedetails/?id=3486077541)
 * [ForeverBurningBarrel](https://steamcommunity.com/sharedfiles/filedetails/?id=3769652828)
 * [Full Assets for DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=3839255933): 134 structures: 91 from Chernarus, 20 from Livonia, 10 from Nasdara and 13 from Sakhal. 
+* [Ghostz World Builder](https://steamcommunity.com/sharedfiles/filedetails/?id=3836891078): A full in-game world editor for DayZ. Build bases, towns, military areas and events right on the map, then save them as one .gwb file that Ghostz World Loader spawns on your server.
 * [GSC Gameworld Assets 2026](https://steamcommunity.com/sharedfiles/filedetails/?id=3711012403)
 * [Hollow Pine Lodge](https://steamcommunity.com/sharedfiles/filedetails/?id=3839832733): Hollow Pine Lodge with a fireplace.
 * [Hospital Building](https://steamcommunity.com/sharedfiles/filedetails/?id=3502745090)
